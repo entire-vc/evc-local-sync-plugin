@@ -141,6 +141,7 @@ Common topics: renames/moves · case sensitivity (Windows/macOS) · watcher miss
 - 💬 [Discussions](https://github.com/entire-vc/.github/discussions)
 - 📧 <support@entire.vc>
 - 🛟 [Where to get help and what to expect](https://github.com/entire-vc/evc-local-sync-plugin/blob/main/SUPPORT.md)
+- Weekly vetted AI tools & MCP digest → https://spark.entire.vc/drops
 
 ## License
 
